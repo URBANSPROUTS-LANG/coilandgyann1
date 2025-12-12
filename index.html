@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gyan Mela 2025 - New Horizon Public School</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Use Inter font -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+        .text-nhps-blue { color: #005A9C; }
+        .bg-nhps-blue { background-color: #005A9C; }
+        .border-nhps-yellow { border-color: #FFC72C; }
+        .shadow-nhps { box-shadow: 0 10px 15px -3px rgba(0, 90, 156, 0.1), 0 4px 6px -2px rgba(0, 90, 156, 0.05); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Hero Section -->
+    <header class="bg-nhps-blue text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-extrabold tracking-tight">NHPS Gyan Mela 2025</h1>
+            <nav class="hidden md:block">
+                <a href="#project-robot" class="mx-3 hover:text-yellow-300 transition duration-300 font-semibold">Featured Project</a>
+                <a href="#overview" class="mx-3 hover:text-yellow-300 transition duration-300">Overview & Impact</a>
+                <a href="#gallery" class="mx-3 hover:text-yellow-300 transition duration-300">Gallery</a>
+                
+                <!-- Visit Now Link pointing to Google Maps Directions -->
+                <a href="https://www.google.com/maps/dir//New+Horizon+Public+School,+100+Feet+Rd,+Indiranagar,+Bengaluru" target="_blank" class="ml-4 px-4 py-2 bg-[#FFC72C] text-nhps-blue font-semibold rounded-full hover:bg-yellow-400 transition duration-300 shadow-md">
+                    Visit Now <i class="fa-solid fa-location-arrow ml-1"></i>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner -->
+        <section id="hero" class="relative bg-white pt-16 pb-24 md:pt-24 overflow-hidden">
+            <div class="container mx-auto px-6 flex flex-col lg:flex-row items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <span class="text-sm font-semibold text-nhps-blue uppercase tracking-widest bg-yellow-100 px-3 py-1 rounded-full">ATL Innovation Showcase</span>
+                    <h2 class="mt-4 text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                        Witness the Power of Practical Knowledge
+                    </h2>
+                    <p class="mt-4 text-xl text-gray-600">
+                        The Gyan Mela is New Horizon Public School’s flagship event, showcasing how students transform classroom theory into **breathtaking, demonstrable projects**. Explore our featured ATL project below!
+                    </p>
+                    
+                    <!-- Key Info Badges -->
+                    <div class="mt-8 flex flex-col space-y-3 sm:flex-row sm:space-y-0 sm:space-x-6">
+                        <div class="flex items-center text-lg font-medium text-gray-800">
+                            <!-- Calendar Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#005A9C] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                            </svg>
+                            Two Days of Discovery
+                        </div>
+                        <div class="flex items-center text-lg font-medium text-gray-800">
+                            <!-- User Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-[#005A9C] mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M7 13h10a5 5 0 01-5 5h0a5 5 0 01-5-5z" />
+                            </svg>
+                            Parents & Public Welcome
+                        </div>
+                    </div>
+
+                    <a href="#project-robot" class="mt-8 inline-flex items-center px-8 py-3 border border-transparent text-lg font-bold rounded-full shadow-lg text-nhps-blue bg-[#FFC72C] hover:bg-yellow-400 transition duration-300 transform hover:scale-105">
+                        Explore Featured Project
+                    </a>
+                </div>
+
+                <!-- Image Placeholder -->
+                <div class="lg:w-1/2 relative w-full h-80 lg:h-96">
+                    <img class="absolute inset-0 w-full h-full object-cover rounded-xl shadow-2xl" 
+                         src="https://placehold.co/800x600/005A9C/FFFFFF?text=Gyan+Mela+Innovation" 
+                         alt="Gyan Mela students presenting projects"
+                         onerror="this.onerror=null;this.src='https://placehold.co/800x600/005A9C/FFFFFF?text=ATL+Innovation';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-tr from-nhps-blue/50 to-transparent rounded-xl"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Project Section: Line Following Robot -->
+        <section id="project-robot" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <h3 class="text-4xl font-extrabold text-center text-gray-900 mb-4">Featured Project: Line Following Robot</h3>
+                <p class="text-xl text-center text-nhps-blue font-semibold mb-12">By: Maggelan, Kavinesh, Parikshet, Paarthav (ATL Gyan Mela)</p>
+                
+                <div class="max-w-6xl mx-auto space-y-12">
+                    
+                    <!-- Project Overview & Image -->
+                    <div class="flex flex-col lg:flex-row-reverse items-center bg-white p-6 md:p-10 rounded-xl shadow-2xl">
+                        <div class="lg:w-1/2 mb-6 lg:mb-0 lg:ml-10">
+                            <h4 class="text-3xl font-bold text-nhps-blue mb-4">About the Robot</h4>
+                            <p class="text-lg text-gray-700 leading-relaxed">
+                                A Line Following Robot is an autonomous mobile machine designed to detect and follow a path, typically a visible line (like a black line on a white surface) drawn on the floor. It's a fundamental concept in robotics, often used for educational purposes and simple industrial applications.
+                            </p>
+                        </div>
+                        <div class="lg:w-1/2 w-full">
+                            <!-- Placeholder image representing the robot -->
+                            <img class="w-full h-72 object-cover rounded-lg border-4 border-[#FFC72C]" 
+                                 src="https://placehold.co/800x500/FFC72C/005A9C?text=Line+Following+Robot+Model" 
+                                 alt="Image of the Line Following Robot hardware"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/FFC72C/005A9C?text=Robot+Hardware';"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Materials and Steps -->
+                    <div class="grid md:grid-cols-2 gap-10">
+                        
+                        <!-- Explanation of Steps -->
+                        <div class="p-8 bg-white rounded-xl shadow-lg border-t-4 border-nhps-blue">
+                            <h4 class="font-bold text-2xl mb-4 text-gray-900">How It Works: The Logic Flow</h4>
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#FFC72C] text-nhps-blue font-bold flex items-center justify-center mr-3">1</div>
+                                    <div>
+                                        <p class="font-semibold text-lg text-nhps-blue">START & Look</p>
+                                        <p class="text-sm text-gray-600">Turns on, gets ready, and uses its sensors to check where the line is right now.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#FFC72C] text-nhps-blue font-bold flex items-center justify-center mr-3">2</div>
+                                    <div>
+                                        <p class="font-semibold text-lg text-nhps-blue">Decision Point</p>
+                                        <p class="text-sm text-gray-600">Checks if the line is exactly in the middle compared to its body using eyes (sensors).</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#FFC72C] text-nhps-blue font-bold flex items-center justify-center mr-3">3</div>
+                                    <div>
+                                        <p class="font-semibold text-lg text-nhps-blue">Steering Action</p>
+                                        <p class="text-sm text-gray-600">If on line: **Go Straight**. If line is left/right: **Turn Left/Right** to move back over the path.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-[#FFC72C] text-nhps-blue font-bold flex items-center justify-center mr-3">4</div>
+                                    <div>
+                                        <p class="font-semibold text-lg text-nhps-blue">Re-check & End</p>
+                                        <p class="text-sm text-gray-600">Stops and wiggles if the line is lost. Checks again after every move. Stops when the finish line is reached.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Materials List -->
+                        <div class="p-8 bg-nhps-blue text-white rounded-xl shadow-lg">
+                            <h4 class="font-bold text-2xl mb-4 border-b border-white/30 pb-2">Key Materials Used</h4>
+                            <ul class="space-y-3 text-lg">
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2 text-[#FFC72C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 0012 21a12.001 12.001 0 008.618-18.016z"></path></svg>
+                                    Arduino Uno (The Brain)
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2 text-[#FFC72C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 0012 21a12.001 12.001 0 008.618-18.016z"></path></svg>
+                                    4 Wheels & 4 Motors (Movement)
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2 text-[#FFC72C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 0012 21a12.001 12.001 0 008.618-18.016z"></path></svg>
+                                    Lithium Battery Holders & 3.7V Batteries
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2 text-[#FFC72C]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 0012 21a12.001 12.001 0 008.618-18.016z"></path></svg>
+                                    Foamboard (Chassis) & Breadboard
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- UPDATED: Event Overview Section with "Future Benefits" Explanation -->
+        <section id="overview" class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-4xl font-bold text-center text-gray-900 mb-6">Gyan Mela 2025: Event Overview</h3>
+                
+                <div class="max-w-4xl mx-auto text-center mb-12">
+                     <p class="text-lg text-gray-700">The Gyan Mela is more than just a fair; it's a glimpse into the future. Our student projects are designed to solve real-world problems. Below are the four key areas of impact demonstrated by this year's innovations.</p>
+                </div>
+                
+                <!-- The 4 Benefits Grid -->
+                <div class="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    
+                    <!-- 1. Logistics -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border-b-4 border-nhps-blue group">
+                        <div class="h-40 bg-blue-100 flex items-center justify-center overflow-hidden relative">
+                             <!-- Abstract/Icon representation -->
+                             <img src="https://placehold.co/400x300/e0f2fe/0369a1?text=Logistics" class="object-cover w-full h-full opacity-90 group-hover:scale-110 transition duration-500" alt="Logistics Icon">
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <svg class="w-16 h-16 text-nhps-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                             </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl text-nhps-blue mb-3">Transforming Logistics</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                <strong>Achieve maximum efficiency</strong> by automating the movement of goods. Like future car factories, AGVs will follow floor lines to deliver parts to exact assembly stations instantly, eliminating waiting time.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Healthcare -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border-b-4 border-[#FFC72C] group">
+                        <div class="h-40 bg-yellow-100 flex items-center justify-center overflow-hidden relative">
+                             <img src="https://placehold.co/400x300/fef3c7/b45309?text=Healthcare" class="object-cover w-full h-full opacity-90 group-hover:scale-110 transition duration-500" alt="Healthcare Icon">
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <svg class="w-16 h-16 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                             </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl text-yellow-700 mb-3">Hospitals & Healthcare</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                <strong>Increase hygiene and safety</strong> by automating sensitive delivery jobs. Robots can move biohazardous materials (like used syringes) to disposal zones, keeping human staff safe from exposure.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 3. Agriculture -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border-b-4 border-green-600 group">
+                        <div class="h-40 bg-green-100 flex items-center justify-center overflow-hidden relative">
+                             <img src="https://placehold.co/400x300/dcfce7/15803d?text=Agriculture" class="object-cover w-full h-full opacity-90 group-hover:scale-110 transition duration-500" alt="Agriculture Icon">
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <svg class="w-16 h-16 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                             </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl text-green-700 mb-3">Agriculture & Farming</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                <strong>Reduce waste & increase yield</strong>. High-tech farms can use autonomous planters that follow GPS paths to ensure every seed is planted at the perfect depth and spacing for maximum production.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 4. Safety -->
+                    <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border-b-4 border-red-600 group">
+                        <div class="h-40 bg-red-100 flex items-center justify-center overflow-hidden relative">
+                             <img src="https://placehold.co/400x300/fee2e2/b91c1c?text=Safety" class="object-cover w-full h-full opacity-90 group-hover:scale-110 transition duration-500" alt="Safety Icon">
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <svg class="w-16 h-16 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                             </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl text-red-700 mb-3">Safety & Inspection</h4>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                <strong>Monitor dangerous areas</strong> safely. Robots can patrol chemical plants with toxic fumes or radiation to check for leaks, ensuring that human workers never have to risk exposure.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="text-center mt-12">
+                    <p class="text-xl font-semibold text-gray-800">Date Announcement: February 2025 (Exact Dates TBD)</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Gallery Placeholder -->
+        <section id="gallery" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h3 class="text-4xl font-bold text-center text-gray-900 mb-12">A Glimpse of Past Innovation</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Image 1 -->
+                    <div class="rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <img class="w-full h-48 object-cover" 
+                             src="https://placehold.co/600x400/0073B7/FFFFFF?text=Line+Following+Robot" 
+                             alt="Student presenting a science model"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/0073B7/FFFFFF?text=Project+1';"
+                        >
+                        <div class="p-4 bg-white">
+                            <p class="text-lg font-semibold text-nhps-blue">Line Following Robot (ATL)</p>
+                            <p class="text-sm text-gray-600">Team Maggelan, Kavinesh, Parikshet, Paarthav</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Image 2 -->
+                    <div class="rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <img class="w-full h-48 object-cover" 
+                             src="https://placehold.co/600x400/FFC72C/005A9C?text=Math+Exhibit" 
+                             alt="Math exhibition with geometry figures"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/FFC72C/005A9C?text=Project+2';"
+                        >
+                        <div class="p-4 bg-white">
+                            <p class="text-lg font-semibold text-nhps-blue">Golden Ratio in Nature (Math)</p>
+                            <p class="text-sm text-gray-600">Grade 6</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Image 3 -->
+                    <div class="rounded-xl overflow-hidden shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <img class="w-full h-48 object-cover" 
+                             src="https://placehold.co/600x400/005A9C/FFFFFF?text=History+Display" 
+                             alt="History project on ancient civilization"
+                             onerror="this.onerror=null;this.src='https://placehold.co/600x400/005A9C/FFFFFF?text=Project+3';"
+                        >
+                        <div class="p-4 bg-white">
+                            <p class="text-lg font-semibold text-nhps-blue">The Indus Valley Grid (History)</p>
+                            <p class="text-sm text-gray-600">Grade 7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <h4 class="text-2xl font-bold mb-4">New Horizon Public School</h4>
+            <p class="text-gray-400">&copy; 2025 Gyan Mela. All Rights Reserved. | Dedicated to fostering hands-on learning and innovation.</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">Contact Us</a>
+                <span class="text-gray-500">|</span>
+                <a href="#" class="text-gray-400 hover:text-white transition duration-300">NHPS Website</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
